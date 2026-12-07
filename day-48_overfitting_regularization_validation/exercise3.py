@@ -216,7 +216,7 @@ for dropout in dropout_values:
         "parameter_count": parameter_count
     }
 
-#  Print report and plot trianing and validation graph.
+#  Print report and plot training and validation graph.
 
 for dropout, model_data in results.items():    
     training_results = model_data["training_results"]
