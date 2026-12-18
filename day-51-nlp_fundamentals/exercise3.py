@@ -1,6 +1,6 @@
 import string
 import numpy as np
-from sklearn.feature_extraction.text import TfidfVectorizer, CountVectorizer
+from sklearn.feature_extraction.text import TfidfVectorizer
 import  math
 
 def preprocess_text(text: str) -> list[str]:
@@ -164,7 +164,6 @@ column_indices = [vocabulary[word] for word in feature_names]
 aligned_matrix = tfidf_weights[:, column_indices]
 
 print(np.allclose(aligned_matrix, vectorized_matrix))
-
 
 
 
