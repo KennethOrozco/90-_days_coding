@@ -64,7 +64,7 @@ print(cl_decoded)
 print(obj_decoded)
 
 mismatched_decoded_a = tokenizer_obj.decode(cl_token_ids)
-mismatched_decoded_b = tokenizer_cl.decode(obj_token_ids)
+mismatched_decoded_b = tokenizer_cl.decode(obj_token_ids    )
 
 print(mismatched_decoded_a)
 print(mismatched_decoded_b)

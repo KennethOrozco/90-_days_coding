@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-14/day 14-exercise/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-14/developer_toolkit/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-15/day-15 practice/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-16/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-18/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-19/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-21/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-22/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-23/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-24/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-25/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-26/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-27/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-28/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-29/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-30/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-31/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-32/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-33/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-34/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-34/day-34 lesson2/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-37_pytorch/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-38_forward_passes_activated_functions/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-39_loss_functions_gradient_descent/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-40_backpropagation_automatic_differentiation/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-41_training_loops/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-42_building_neural_networks/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-43_multi_layer_neural_networks/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-44_binary_classification/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-45_Multiclass_Classification/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-46_Datasets_Data_loaders_Minibatchtraining/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-47_optimizers_and_learning_rates/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-48_overfitting_regularization_validation/.venv" />
+    </content>
+    <orderEntry type="jdk" jdkName="~\90-days-coding\.venv" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+  <component name="PackageRequirementsSettings" />
+  <component name="PyDocumentationSettings" />
+  <component name="ReSTService" />
+  <component name="TestRunnerService">
+    <option name="PROJECT_TEST_RUNNER" value="py.test" />
+  </component>
+</module>
